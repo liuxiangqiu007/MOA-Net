@@ -12,5 +12,5 @@
 # 2. Prepare the datasets.
 
 - TAG Dataset: The TAG dataset can be downloaded from this [website](https://touch-and-go.github.io).
-- OF Real and OF Real Datasets: The OF Real / 2.0 datasets can be downloaded from this [website](dropbox.com/scl/fo/ymd3693807jucdxj7cj1k/AMtyNZgmC1ynxFWZtVsV5gI?rlkey=hr1y85tzadepw7zb5wb9ebs0b&st=xr2keno9&dl=0).
+- OF Real and OF Real Datasets: The OF Real / 2.0 datasets can be downloaded from this [website](https://github.com/objectfolder/material-classification).
 - Calandra Dataset: : The Calandra dataset can be downloaded from this [website](https://lasr.org/research/feeling-of-success) and generate the Calandra dataset as MViTac.
